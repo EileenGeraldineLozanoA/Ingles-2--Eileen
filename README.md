@@ -13,7 +13,7 @@ A public web page with six sections:
 
 | Section | What goes there |
 |---|---|
-| Home | Your name, your role, your links |
+| Home | My name is Eileen Geraldine Lozano Alvardo, my role is a student of engineering in the technical professional career in web programming, my email is eigeloal@gmail.com |
 | About | Two or three sentences about you |
 | Skills | Your technical and professional skills |
 | Resume | Your education and your experience |
